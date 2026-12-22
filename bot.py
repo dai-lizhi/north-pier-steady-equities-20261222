@@ -12,6 +12,8 @@ Runs on the entrant's own machine (never in the grading sandbox):
 Without LIVE=1 it prints the orders it would place and sends nothing.
 Set CLOSE_ALL=1 to target a flat book (deadline wind-down).
 No secrets are stored in this repository; the key comes from the env.
+Revision note: requests carry a browser-like User-Agent because the
+predicted.gg edge rejects the default urllib agent with HTTP 403.
 """
 
 import csv
